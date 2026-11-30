@@ -666,6 +666,33 @@
                                       <div class="col-lg-4 col-md-4 p-0">
                                 <div class="post-slide">
                                     <div class="post-img">
+                                        <a href="material-traceability-and-mill-test-certificates-why-they-matter.php">
+                                            <img src="img/blog/material-traceability-and-mill-test-certificates-why-they-matter.webp"
+                                                alt="blog"> </a>
+                                    </div>
+                                    <div class="post-content">
+                                        <div class="post-date">
+                                            <span class="month">30 Nov 2026</span>
+
+                                        </div>
+                                        <h5 class="post-title"><a
+                                                href="material-traceability-and-mill-test-certificates-why-they-matter.php">
+                                            Material Traceability and Mill Test Certificates: Why They Matter
+                                                </a></h5>
+                                        <p class="post-description"> 
+                                        For steel and aluminium fabrication businesses, the quality of the material they work with matters the most...
+
+                                        </p>
+                                    </div>
+                                    <a class="post-bar"
+                                        href="material-traceability-and-mill-test-certificates-why-they-matter.php">
+                                        Read More </a>
+                                </div>
+                            </div>
+                            
+                                      <div class="col-lg-4 col-md-4 p-0">
+                                <div class="post-slide">
+                                    <div class="post-img">
                                         <a href="what-information-should-you-provide-when-requesting-a-metal-fabrication-quotation.php">
                                             <img src="img/blog/what-information-should-you-provide-when-requesting-a-metal-fabrication-quotation.webp"
                                                 alt="blog"> </a>
@@ -716,33 +743,7 @@
                                         Read More </a>
                                 </div>
                             </div>
-                            
-                                <div class="col-lg-4 col-md-4 p-0">
-                                <div class="post-slide">
-                                    <div class="post-img">
-                                        <a href="from-cad-drawing-to-finished-component-a-complete-manufacturing-workflow.php">
-                                            <img src="img/blog/from-cad-drawing-to-finished-component-a-complete-manufacturing-workflow.webp"
-                                                alt="blog"> </a>
-                                    </div>
-                                    <div class="post-content">
-                                        <div class="post-date">
-                                            <span class="month">13 Aug 2026</span>
-
-                                        </div>
-                                        <h5 class="post-title"><a
-                                                href="from-cad-drawing-to-finished-component-a-complete-manufacturing-workflow.php">
-                                                From CAD Drawing to Finished Component: A Complete Manufacturing Workflow
-                                                </a></h5>
-                                        <p class="post-description"> 
-                                        Every part that we see inside a machine, a construction site, or an oil rig was once a drawing on paper. Before ending up a physical...
-
-                                        </p>
-                                    </div>
-                                    <a class="post-bar"
-                                        href="from-cad-drawing-to-finished-component-a-complete-manufacturing-workflow.php">
-                                        Read More </a>
-                                </div>
-                            </div>
+                      
                             
                        
                         
